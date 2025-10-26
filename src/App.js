@@ -5,7 +5,7 @@ import { Plus, Timer, Dumbbell, CheckCircle, LogOut } from 'lucide-react';
 // Auth0 Configuration - Replace these with your actual values
 const AUTH0_DOMAIN = 'dev-eqq8cewauaf67lub.us.auth0.com';
 const AUTH0_CLIENT_ID = 'pbLaDO8NGz3oVQKctDS0O83JkFuuSGFj';
-const API_URL = 'https://liftlogger-api-dragan-dgecbkbfazf7gugc.centralus-01.azurewebsites.net/';
+const API_URL = 'https://liftlogger-api-dragan-dgecbkbfazf7gugc.centralus-01.azurewebsites.net/api';
 
 const PRESET_EXERCISES = [
   { id: 1, name: 'Squat', muscle_group: 'Legs' },
