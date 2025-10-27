@@ -341,7 +341,7 @@ export default function LiftLogger() {
     return (
       <div className="min-h-screen bg-gray-900 text-white flex items-center justify-center">
         <div className="text-center">
-          <Dumbbell className="w-16 h-16 mx-auto mb-4 text-blue-400 animate-pulse" />
+          <Dumbbell className="w-16 h-16 mx-auto mb-4 text-purple-400 animate-pulse" />
           <p className="text-gray-400">Loading...</p>
         </div>
       </div>
@@ -353,7 +353,7 @@ export default function LiftLogger() {
     return (
       <div className="min-h-screen bg-gray-900 text-white flex items-center justify-center p-4">
         <div className="max-w-md w-full text-center">
-          <Dumbbell className="w-20 h-20 mx-auto mb-6 text-blue-400" />
+          <Dumbbell className="w-20 h-20 mx-auto mb-6 text-purple-400" />
           <h1 className="text-4xl font-bold mb-4">Lift Logger</h1>
           <p className="text-gray-400 mb-8">Track your workouts, analyze your progress</p>
           
@@ -433,7 +433,7 @@ export default function LiftLogger() {
 
             <button
               onClick={startWorkout}
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-lg text-lg"
+              className="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 rounded-lg text-lg"
             >
               Start Workout
             </button>
@@ -479,15 +479,15 @@ export default function LiftLogger() {
             <h2 className="font-bold text-xl mb-4">Summary</h2>
             <div className="grid grid-cols-3 gap-4 mb-6">
               <div className="text-center">
-                <p className="text-3xl font-bold text-blue-400">{todaySets.length}</p>
+                <p className="text-3xl font-bold text-purple-400">{todaySets.length}</p>
                 <p className="text-sm text-gray-400">Total Sets</p>
               </div>
               <div className="text-center">
-                <p className="text-3xl font-bold text-blue-400">{totalVolume.toLocaleString()}</p>
+                <p className="text-3xl font-bold text-purple-400">{totalVolume.toLocaleString()}</p>
                 <p className="text-sm text-gray-400">Total Volume (lbs)</p>
               </div>
               <div className="text-center">
-                <p className="text-3xl font-bold text-blue-400">{workoutDuration}</p>
+                <p className="text-3xl font-bold text-purple-400">{workoutDuration}</p>
                 <p className="text-sm text-gray-400">Minutes</p>
               </div>
             </div>
@@ -521,7 +521,7 @@ export default function LiftLogger() {
 
           <button
             onClick={finishAndReset}
-            className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-lg text-lg"
+            className="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 rounded-lg text-lg"
           >
             Done
           </button>
@@ -541,7 +541,7 @@ export default function LiftLogger() {
               <p className="text-sm text-gray-400">{todaySets.length} sets logged</p>
             </div>
             <div className="flex items-center gap-2 bg-gray-700 px-4 py-2 rounded-lg">
-              <Timer className="w-4 h-4 text-blue-400" />
+              <Timer className="w-4 h-4 text-purple-400" />
               <span className="font-mono text-lg">{formatTime(restTimer)}</span>
             </div>
           </div>
@@ -563,7 +563,7 @@ export default function LiftLogger() {
               </select>
               <button
                 onClick={() => setShowNewExercise(true)}
-                className="mt-2 text-blue-400 text-sm flex items-center gap-1"
+                className="mt-2 text-purple-400 text-sm flex items-center gap-1"
               >
                 <Plus className="w-4 h-4" /> Add new exercise
               </button>
@@ -586,7 +586,7 @@ export default function LiftLogger() {
                   className="w-full bg-gray-600 rounded px-3 py-2"
                 />
                 <div className="flex gap-2">
-                  <button onClick={addNewExercise} className="bg-blue-600 px-4 py-2 rounded flex-1">
+                  <button onClick={addNewExercise} className="bg-purple-600 px-4 py-2 rounded flex-1">
                     Add
                   </button>
                   <button onClick={() => setShowNewExercise(false)} className="bg-gray-600 px-4 py-2 rounded">
@@ -675,7 +675,7 @@ export default function LiftLogger() {
 
             <button
               onClick={logSet}
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-lg text-lg"
+              className="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 rounded-lg text-lg"
             >
               {editingSetId ? 'Update Set' : 'Log Set'}
             </button>
@@ -727,7 +727,7 @@ export default function LiftLogger() {
                       )}
                       <button
                         onClick={() => editSet(set)}
-                        className="text-xs bg-gray-600 hover:bg-blue-600 px-2 py-1 rounded"
+                        className="text-xs bg-gray-600 hover:bg-purple-600 px-2 py-1 rounded"
                       >
                         Edit
                       </button>
